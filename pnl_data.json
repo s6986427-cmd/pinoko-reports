@@ -1,0 +1,209 @@
+{
+  "days": [
+    {
+      "date": "12/1",
+      "sheets": 0,
+      "ushowTotal": 0,
+      "ushowExpense": 0,
+      "extraIncome": 0,
+      "extraExpense": 0,
+      "total": 0,
+      "expense": 0,
+      "net": 0
+    },
+    {
+      "date": "12/2",
+      "sheets": 7,
+      "ushowTotal": 11760,
+      "ushowExpense": 51,
+      "extraIncome": 0,
+      "extraExpense": 0,
+      "total": 11760,
+      "expense": 51,
+      "net": 11709
+    },
+    {
+      "date": "12/3",
+      "sheets": 9,
+      "ushowTotal": 7510,
+      "ushowExpense": 2326,
+      "extraIncome": 0,
+      "extraExpense": 0,
+      "total": 7510,
+      "expense": 2326,
+      "net": 5184
+    },
+    {
+      "date": "12/4",
+      "sheets": 9,
+      "ushowTotal": 18480,
+      "ushowExpense": 800,
+      "extraIncome": 0,
+      "extraExpense": 0,
+      "total": 18480,
+      "expense": 800,
+      "net": 17680
+    },
+    {
+      "date": "12/5",
+      "weather": {
+        "tempMax": 30.7,
+        "tempMin": 23.1,
+        "precipitation": 0,
+        "code": 3,
+        "description": "陰天"
+      },
+      "sheets": 43,
+      "ushowTotal": 53805,
+      "ushowExpense": 1509,
+      "extraIncome": 0,
+      "extraExpense": 0,
+      "total": 53805,
+      "expense": 1509,
+      "net": 52296
+    }
+  ],
+  "brandMonth": {
+    "2000": 74440,
+    "2001": 7840,
+    "3000": 120,
+    "4000": 335,
+    "6000": 7840,
+    "7000": 980
+  },
+  "monthTotal": 91555,
+  "monthExpense": 4686,
+  "hourlyMonth": [
+    {
+      "Time": "12",
+      "Total": 980,
+      "Cash": 980,
+      "Change": 0,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 1,
+      "SaleCounts": 1,
+      "VoidCounts": 0,
+      "FoodCounts": 1,
+      "Count": 1
+    },
+    {
+      "Time": "13",
+      "Total": 14460,
+      "Cash": 11520,
+      "Change": 400,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 6,
+      "SaleCounts": 6,
+      "VoidCounts": 0,
+      "FoodCounts": 18,
+      "Count": 6
+    },
+    {
+      "Time": "14",
+      "Total": 13010,
+      "Cash": 8890,
+      "Change": 0,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 15,
+      "SaleCounts": 15,
+      "VoidCounts": 0,
+      "FoodCounts": 39,
+      "Count": 15
+    },
+    {
+      "Time": "15",
+      "Total": 21740,
+      "Cash": 3700,
+      "Change": 0,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 13,
+      "SaleCounts": 13,
+      "VoidCounts": 0,
+      "FoodCounts": 37,
+      "Count": 13
+    },
+    {
+      "Time": "16",
+      "Total": 14780,
+      "Cash": 10260,
+      "Change": 980,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 12,
+      "SaleCounts": 12,
+      "VoidCounts": 0,
+      "FoodCounts": 25,
+      "Count": 12
+    },
+    {
+      "Time": "17",
+      "Total": 16330,
+      "Cash": 5550,
+      "Change": 0,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 13,
+      "SaleCounts": 13,
+      "VoidCounts": 2,
+      "FoodCounts": 20,
+      "Count": 13
+    },
+    {
+      "Time": "18",
+      "Total": 4075,
+      "Cash": 4075,
+      "Change": 0,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 2,
+      "SaleCounts": 2,
+      "VoidCounts": 0,
+      "FoodCounts": 11,
+      "Count": 2
+    },
+    {
+      "Time": "19",
+      "Total": 3240,
+      "Cash": 100,
+      "Change": 0,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 4,
+      "SaleCounts": 4,
+      "VoidCounts": 0,
+      "FoodCounts": 17,
+      "Count": 4
+    },
+    {
+      "Time": "20",
+      "Total": 1960,
+      "Cash": 1960,
+      "Change": 40,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 1,
+      "SaleCounts": 1,
+      "VoidCounts": 0,
+      "FoodCounts": 2,
+      "Count": 1
+    },
+    {
+      "Time": "21",
+      "Total": 980,
+      "Cash": 0,
+      "Change": 0,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 1,
+      "SaleCounts": 1,
+      "VoidCounts": 0,
+      "FoodCounts": 1,
+      "Count": 1
+    }
+  ],
+  "updatedAt": "2026-12-06T05:59:03.000Z"
+}
