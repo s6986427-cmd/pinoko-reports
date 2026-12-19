@@ -201,11 +201,11 @@
     {
       "date": "12/19",
       "weather": {
-        "tempMax": 18.9,
+        "tempMax": 20.1,
         "tempMin": 13.5,
-        "precipitation": 2.7,
-        "code": 80,
-        "description": "短暫陣雨（弱）"
+        "precipitation": 0.4,
+        "code": 51,
+        "description": "毛毛雨（弱）"
       },
       "sheets": 9,
       "ushowTotal": 6550,
@@ -373,5 +373,5 @@
       "Count": 1
     }
   ],
-  "updatedAt": "2026-12-20T03:15:38.000Z"
+  "updatedAt": "2026-12-20T04:11:27.000Z"
 }
