@@ -910,7 +910,7 @@ async function deployToGitHub() {
   if (IS_CLOUD) { console.log('（雲端環境，由 Actions 負責 commit）'); return; }
   console.log('部署到 GitHub Pages...');
   try {
-    execSync(`/Users/chun/.nvm/versions/node/v24.16.0/bin/node "/Users/chun/Desktop/pinoko-web/deploy.js"`, { stdio: 'inherit' });
+    execSync(`/Users/chun/.nvm/versions/node/v24.16.0/bin/node "/Users/chun/Desktop/pinoko-web/deploy.js"`, { stdio: 'inherit', timeout: 5 * 60 * 1000, killSignal: 'SIGKILL' }); // 最多 5 分鐘，避免卡住後續排程
     console.log('✅ GitHub Pages 更新完成');
   } catch (e) {
     console.error('GitHub Pages 部署失敗:', e.message);

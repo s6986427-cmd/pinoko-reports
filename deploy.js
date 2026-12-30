@@ -91,6 +91,7 @@ async function main() {
     console.log('推送到 GitHub...');
     const pushResult = spawnSync('git', ['-C', SRC, 'push', '--force', '-u', 'origin', 'main'], {
       encoding: 'utf8', stdio: 'inherit',
+      timeout: 4 * 60 * 1000, killSignal: 'SIGKILL', // 推送最多 4 分鐘，早於外層 5 分鐘，才能正常清掉暫存憑證
       env: { ...process.env, GIT_TERMINAL_PROMPT: '0' }
     });
     if (pushResult.status !== 0) throw new Error('推送失敗');
