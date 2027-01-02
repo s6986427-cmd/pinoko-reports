@@ -20,26 +20,26 @@
         "code": 51,
         "description": "毛毛雨（弱）"
       },
-      "sheets": 17,
-      "ushowTotal": 15180,
+      "sheets": 21,
+      "ushowTotal": 18160,
       "ushowExpense": 726,
       "extraIncome": 0,
       "extraExpense": 0,
-      "total": 15180,
+      "total": 18160,
       "expense": 726,
-      "net": 14454
+      "net": 17434
     }
   ],
   "brandMonth": {
-    "1000": 9260,
+    "1000": 12440,
     "2000": 7560,
     "2001": 3920,
     "3000": 1280,
-    "4000": 40,
+    "4000": -160,
     "6000": 980,
     "7000": 1860
   },
-  "monthTotal": 24900,
+  "monthTotal": 27880,
   "monthExpense": 1181,
   "hourlyMonth": [
     {
@@ -119,7 +119,46 @@
       "VoidCounts": 0,
       "FoodCounts": 9,
       "Count": 6
+    },
+    {
+      "Time": "21",
+      "Total": 2380,
+      "Cash": 1060,
+      "Change": 250,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 3,
+      "SaleCounts": 3,
+      "VoidCounts": 0,
+      "FoodCounts": 14,
+      "Count": 3
+    },
+    {
+      "Time": "22",
+      "Total": 0,
+      "Cash": -1980,
+      "Change": 0,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 0,
+      "SaleCounts": 0,
+      "VoidCounts": 1,
+      "FoodCounts": 0,
+      "Count": 0
+    },
+    {
+      "Time": "23",
+      "Total": 600,
+      "Cash": 600,
+      "Change": 0,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 1,
+      "SaleCounts": 1,
+      "VoidCounts": 0,
+      "FoodCounts": 2,
+      "Count": 1
     }
   ],
-  "updatedAt": "2027-01-02T20:02:23.000Z"
+  "updatedAt": "2027-01-03T02:11:18.000Z"
 }
