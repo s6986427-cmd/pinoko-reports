@@ -1,0 +1,125 @@
+{
+  "days": [
+    {
+      "date": "1/1",
+      "sheets": 13,
+      "ushowTotal": 9720,
+      "ushowExpense": 455,
+      "extraIncome": 0,
+      "extraExpense": 0,
+      "total": 9720,
+      "expense": 455,
+      "net": 9265
+    },
+    {
+      "date": "1/2",
+      "weather": {
+        "tempMax": 20.6,
+        "tempMin": 13,
+        "precipitation": 0.1,
+        "code": 51,
+        "description": "毛毛雨（弱）"
+      },
+      "sheets": 17,
+      "ushowTotal": 15180,
+      "ushowExpense": 726,
+      "extraIncome": 0,
+      "extraExpense": 0,
+      "total": 15180,
+      "expense": 726,
+      "net": 14454
+    }
+  ],
+  "brandMonth": {
+    "1000": 9260,
+    "2000": 7560,
+    "2001": 3920,
+    "3000": 1280,
+    "4000": 40,
+    "6000": 980,
+    "7000": 1860
+  },
+  "monthTotal": 24900,
+  "monthExpense": 1181,
+  "hourlyMonth": [
+    {
+      "Time": "12",
+      "Total": 2220,
+      "Cash": 780,
+      "Change": 420,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 6,
+      "SaleCounts": 4,
+      "VoidCounts": 0,
+      "FoodCounts": 11,
+      "Count": 4
+    },
+    {
+      "Time": "13",
+      "Total": 740,
+      "Cash": 740,
+      "Change": 260,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 1,
+      "SaleCounts": 1,
+      "VoidCounts": 0,
+      "FoodCounts": 4,
+      "Count": 1
+    },
+    {
+      "Time": "14",
+      "Total": 2000,
+      "Cash": 2000,
+      "Change": 10,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 8,
+      "SaleCounts": 4,
+      "VoidCounts": 0,
+      "FoodCounts": 11,
+      "Count": 4
+    },
+    {
+      "Time": "15",
+      "Total": 9280,
+      "Cash": 3950,
+      "Change": 110,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 14,
+      "SaleCounts": 10,
+      "VoidCounts": 1,
+      "FoodCounts": 32,
+      "Count": 10
+    },
+    {
+      "Time": "16",
+      "Total": 5160,
+      "Cash": 1440,
+      "Change": 0,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 8,
+      "SaleCounts": 5,
+      "VoidCounts": 0,
+      "FoodCounts": 14,
+      "Count": 5
+    },
+    {
+      "Time": "17",
+      "Total": 5500,
+      "Cash": 3540,
+      "Change": 0,
+      "CreditCardPrice": 0,
+      "UberEatsPrice": 0,
+      "People": 6,
+      "SaleCounts": 6,
+      "VoidCounts": 0,
+      "FoodCounts": 9,
+      "Count": 6
+    }
+  ],
+  "updatedAt": "2027-01-02T20:02:23.000Z"
+}
